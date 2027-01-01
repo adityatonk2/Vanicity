@@ -1,2 +1,0 @@
-# Vanicity
-# Vanicity
